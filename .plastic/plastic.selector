@@ -1,0 +1,4 @@
+repository "Eaxmple2Quirky3D/Eaxmple2Quirky3D@5773891772420@cloud"
+  path "/"
+    br "/main"
+    co "/main"
